@@ -27,4 +27,3 @@
 - `sum_array.c`
 - `loops.c`
 - `strings.c`
-
