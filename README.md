@@ -1,6 +1,6 @@
 ## Programs
 
-### Basics
+### basics
 - `positive_negative_or_zero.c`
 - `c_programming_welcome.c`
 - `sum_three_integers.c`
@@ -14,8 +14,6 @@
 - `welcome_message.c`
 - `grade_from_marks.c`
 - `pass_or_fail.c`
-
-### Arrays and Pointers
 - `arrays.c`
 - `array_of_structures.c`
 - `pointers.c`
@@ -27,8 +25,6 @@
 - `print_array_in_reverse.c`
 - `find_smallest_array_value.c`
 - `sum_array.c`
-
-### Loops and Strings
 - `loops.c`
 - `strings.c`
 
