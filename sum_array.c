@@ -8,3 +8,4 @@ sum=sum+arr[i];
 printf("Sum= %d\n",sum);
 return 0;
 }
+

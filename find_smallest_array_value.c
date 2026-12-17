@@ -10,3 +10,4 @@ num= arr[i];
 printf("Smallest number is= %d\n",num);
 return 0;
 }
+

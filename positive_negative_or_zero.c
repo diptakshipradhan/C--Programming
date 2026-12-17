@@ -12,3 +12,4 @@ else
 printf("Number is 0 \n");
 return 0;
 }
+

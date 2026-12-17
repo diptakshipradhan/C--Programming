@@ -12,3 +12,4 @@ else
 printf("%d is greater \n",b);
 return 0;
 }
+

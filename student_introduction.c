@@ -8,3 +8,4 @@ printf("C is funny \n");
 printf("Ready to learn C-PROGRAMMING\n");
 return 0;
 }
+

@@ -10,3 +10,4 @@ else
 printf("Odd Number \n");
 return 0;
 }
+

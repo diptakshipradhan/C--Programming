@@ -10,3 +10,4 @@ else
 printf(" %d is not divisible by 5 \n",num);
 return 0;
 }
+
