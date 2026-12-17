@@ -31,3 +31,12 @@
 ### Loops and Strings
 - `loops.c`
 - `strings.c`
+
+## Source and Attribution
+
+The C programming examples in this repository are based on and adapted from:
+
+- Original repository: https://github.com/omtambekarr/college-c-programs
+- Original author/source: @omtambekarr
+
+The examples are shared here for learning and educational reference.
